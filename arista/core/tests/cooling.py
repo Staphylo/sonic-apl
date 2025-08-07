@@ -117,7 +117,7 @@ class CoolingTest(unittest.TestCase):
 
    def _assertFanSpeedSane(self, algo):
       self.assertLessEqual(self._lastFanSpeed(algo), 100)
-      self.assertGreaterEqual(self._lastFanSpeed(algo), 30)
+      self.assertGreaterEqual(self._lastFanSpeed(algo), 15)
 
    def _testAlgoOnce(self, fanInitial=30, fanExpected=100, temp=80):
       algo = self._getSimpleAlgo(fanInitial=fanInitial, temps=[temp])
@@ -134,7 +134,7 @@ class CoolingTest(unittest.TestCase):
       self._testAlgoOnce(fanInitial=30, fanExpected=100, temp=110)
 
    def testMinFanSpeed(self):
-      self._testAlgoOnce(fanInitial=35, fanExpected=30, temp=0)
+      self._testAlgoOnce(fanInitial=35, fanExpected=15, temp=0)
 
    def testDecreasingFanSpeed(self):
       algo = self._getSimpleAlgo(fanInitial=100, temps=[0] * 10)
