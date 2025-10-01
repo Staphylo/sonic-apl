@@ -52,7 +52,7 @@ class Config():
          cls.instance_.cooling_max_decrease = 10
          cls.instance_.cooling_max_increase = 25
          cls.instance_.cooling_min_speed = None
-         cls.instance_.cooling_loop_interval = 20
+         cls.instance_.cooling_loop_interval = 10
          cls.instance_.cooling_target_offset = None
          cls.instance_.cooling_target_factor = 0.8
          cls.instance_.cooling_xcvr_target_offset = -5
